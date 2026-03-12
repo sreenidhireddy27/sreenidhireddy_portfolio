@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Branch Selection</h2>
+        <select onchange="showBranch(this.value)">
+            <option value="">Select Branch</option>
+            <option value="CSE">CSE</option>
+            <option value="ECE">ECE</option>
+        </select>
+        <p id="result"></p>
+        <script>
+            function showBranch(branch){
+                document.getElementById("result").innerText="You selected"+branch;
+            }
+        </script>
+    </body>
+</html>

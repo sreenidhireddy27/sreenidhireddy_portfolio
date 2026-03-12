@@ -1,0 +1,107 @@
+/* General page styling */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #f3d2ff00, #fc9f9f00);
+  color: #333;
+}
+
+/* Navigation bar */
+nav {
+  background: #ed61ffae;
+  padding: 15px;
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+nav ul li a:hover {
+  color: #ffe082;
+}
+
+/* Container */
+.photo-container {
+  height:300px;
+  width: 300px;
+  margin: 40px auto;
+  background: #ffffff28;
+  padding: 30px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.534);
+  background-image:url("sreyouuuu.jpeg") ;
+  background-repeat: no-repeat;
+ 
+
+}
+
+/* Form styling */
+.form fieldset {
+  border: 2px solid #ff618100;
+  border-radius: 8px;
+  padding: 20px;
+  background: #fdf2fd50;
+}
+.form legend {
+  font-weight: bold;
+  color: #61d2ff00;
+}
+.form label {
+  font-weight: bold;
+  color: #444;
+}
+.form input[type="text"],
+.form input[type="email"],
+.form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #cccccc00;
+  border-radius: 6px;
+  transition: border-color 0.3s ease;
+}
+.form input[type="text"]:focus,
+.form input[type="email"]:focus,
+.form textarea:focus {
+  border-color: #d761ff00;
+  outline: none;
+}
+
+/* Submit button */
+.form input[type="submit"] {
+  background: #61ff6b00;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+.form input[type="submit"]:hover {
+  background: #e85d5030;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(135deg, #ea666600, #764ba2);
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+.box{
+  margin-right:100px;
+}
